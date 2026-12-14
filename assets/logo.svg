@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220">
+  <rect width="220" height="220" rx="18" fill="#2e4634"/>
+  <rect x="10" y="10" width="200" height="200" rx="12" fill="none" stroke="#c9b458" stroke-width="3"/>
+  <circle cx="110" cy="78" r="42" fill="none" stroke="#e8d98a" stroke-width="4"/>
+  <text x="110" y="92" text-anchor="middle" font-family="Courier New, monospace" font-size="34" font-weight="bold" fill="#e8d98a">489</text>
+  <g transform="rotate(-9 110 158)">
+    <rect x="38" y="134" width="144" height="48" rx="7" fill="none" stroke="#7fc98f" stroke-width="4"/>
+    <rect x="45" y="141" width="130" height="34" rx="5" fill="none" stroke="#7fc98f" stroke-width="2"/>
+    <text x="110" y="167" text-anchor="middle" font-family="Courier New, monospace" font-size="25" font-weight="bold" letter-spacing="3" fill="#7fc98f">VÁLIDO</text>
+  </g>
+</svg>

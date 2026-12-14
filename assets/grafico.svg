@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f3ecd9"/>
+<line x1="40" y1="82" x2="780" y2="82" stroke="#c9bfa3" stroke-width="1"/>
+<line x1="40" y1="122" x2="780" y2="122" stroke="#c9bfa3" stroke-width="1"/>
+<line x1="40" y1="162" x2="780" y2="162" stroke="#c9bfa3" stroke-width="1"/>
+<line x1="40" y1="202" x2="780" y2="202" stroke="#c9bfa3" stroke-width="1"/>
+<line x1="40" y1="242" x2="780" y2="242" stroke="#c9bfa3" stroke-width="1"/>
+<line x1="40" y1="282" x2="780" y2="282" stroke="#c9bfa3" stroke-width="1"/>
+<line x1="40" y1="322" x2="780" y2="322" stroke="#c9bfa3" stroke-width="1"/>
+<line x1="40" y1="362" x2="780" y2="362" stroke="#c9bfa3" stroke-width="1"/>
+<line x1="40" y1="402" x2="780" y2="402" stroke="#c9bfa3" stroke-width="1"/>
+<text x="40" y="48" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#2e4634">Validador BR — movimento do guichê (demo)</text>
+<text x="40" y="74" font-family="Courier New, monospace" font-size="14" fill="#6b5d43">documentos fictícios de teste · carimbo verde = válido · carimbo vermelho = inválido</text>
+<text x="40" y="113" font-family="Georgia, serif" font-size="16" fill="#2e4634">CPF</text>
+<rect x="150" y="96" width="186" height="24" fill="#2e7d4f"/>
+<text x="158" y="113" font-family="Courier New, monospace" font-size="14" fill="#ffffff">1</text>
+<rect x="336" y="96" width="186" height="24" fill="#b03a2e"/>
+<text x="344" y="113" font-family="Courier New, monospace" font-size="14" fill="#ffffff">1</text>
+<text x="742" y="113" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#8a7a55" transform="rotate(-4 742 113)">2 doc.</text>
+<text x="40" y="153" font-family="Georgia, serif" font-size="16" fill="#2e4634">CNPJ</text>
+<rect x="150" y="136" width="373" height="24" fill="#2e7d4f"/>
+<text x="158" y="153" font-family="Courier New, monospace" font-size="14" fill="#ffffff">2</text>
+<rect x="523" y="136" width="186" height="24" fill="#b03a2e"/>
+<text x="531" y="153" font-family="Courier New, monospace" font-size="14" fill="#ffffff">1</text>
+<text x="742" y="153" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#8a7a55" transform="rotate(-4 742 153)">3 doc.</text>
+<text x="40" y="193" font-family="Georgia, serif" font-size="16" fill="#2e4634">CEP</text>
+<rect x="150" y="176" width="186" height="24" fill="#2e7d4f"/>
+<text x="158" y="193" font-family="Courier New, monospace" font-size="14" fill="#ffffff">1</text>
+<text x="742" y="193" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#8a7a55" transform="rotate(-4 742 193)">1 doc.</text>
+<text x="40" y="233" font-family="Georgia, serif" font-size="16" fill="#2e4634">Placa de veículo</text>
+<rect x="150" y="216" width="373" height="24" fill="#2e7d4f"/>
+<text x="158" y="233" font-family="Courier New, monospace" font-size="14" fill="#ffffff">2</text>
+<rect x="523" y="216" width="186" height="24" fill="#b03a2e"/>
+<text x="531" y="233" font-family="Courier New, monospace" font-size="14" fill="#ffffff">1</text>
+<text x="742" y="233" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#8a7a55" transform="rotate(-4 742 233)">3 doc.</text>
+<text x="40" y="273" font-family="Georgia, serif" font-size="16" fill="#2e4634">Chave Pix</text>
+<rect x="150" y="256" width="560" height="24" fill="#2e7d4f"/>
+<text x="158" y="273" font-family="Courier New, monospace" font-size="14" fill="#ffffff">3</text>
+<text x="742" y="273" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#8a7a55" transform="rotate(-4 742 273)">3 doc.</text>
+<text x="40" y="313" font-family="Georgia, serif" font-size="16" fill="#2e4634">Telefone BR</text>
+<rect x="150" y="296" width="186" height="24" fill="#2e7d4f"/>
+<text x="158" y="313" font-family="Courier New, monospace" font-size="14" fill="#ffffff">1</text>
+<rect x="336" y="296" width="186" height="24" fill="#b03a2e"/>
+<text x="344" y="313" font-family="Courier New, monospace" font-size="14" fill="#ffffff">1</text>
+<text x="742" y="313" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#8a7a55" transform="rotate(-4 742 313)">2 doc.</text>
+<text x="40" y="353" font-family="Georgia, serif" font-size="16" fill="#2e4634">Título de eleitor</text>
+<rect x="150" y="336" width="186" height="24" fill="#2e7d4f"/>
+<text x="158" y="353" font-family="Courier New, monospace" font-size="14" fill="#ffffff">1</text>
+<text x="742" y="353" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#8a7a55" transform="rotate(-4 742 353)">1 doc.</text>
+<text x="40" y="393" font-family="Georgia, serif" font-size="16" fill="#2e4634">PIS/PASEP</text>
+<rect x="150" y="376" width="186" height="24" fill="#2e7d4f"/>
+<text x="158" y="393" font-family="Courier New, monospace" font-size="14" fill="#ffffff">1</text>
+<rect x="336" y="376" width="186" height="24" fill="#b03a2e"/>
+<text x="344" y="393" font-family="Courier New, monospace" font-size="14" fill="#ffffff">1</text>
+<text x="742" y="393" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#8a7a55" transform="rotate(-4 742 393)">2 doc.</text>
+<text x="40" y="438" font-family="Courier New, monospace" font-size="13" fill="#6b5d43">ARA 489 · 100% local · nenhum documento sai desta máquina</text>
+</svg>
