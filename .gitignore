@@ -1,0 +1,4 @@
+/validadorbr
+*.exe
+__pycache__/
+.DS_Store
